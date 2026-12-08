@@ -20,8 +20,8 @@ module tt_um_earumee_mux4_1 (
     wire I1 = ui_in[1];
 	wire I2 = ui_in[2];
     wire I3 = ui_in[3];
-    wire S1 = ui_in[4];
-	wire S0 = ui_in[5];
+    wire S0 = ui_in[4];
+	wire S1 = ui_in[5];
     wire Y;
 
     assign Y = (~S1 & ~S0) ? I0 :
